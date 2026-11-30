@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>JavaScript Exersices 2</title>
+</head>
+<body>
+	<h1>JavaScript Exersices 2</h1>
+
+	ชื่อ: <input type="text" placeholder="ใส่ชื่อตรงนี้ค่าา" 
+	id="userName">
+
+	<button
+		onclick="turnOn() "
+	>
+	
+	Trun on the light
+	</button>
+
+	<img id="myImg" src="img/pic_bulboff.gif">
+
+	<button
+		onclick="turnOff() "
+	>
+	Trun off the light
+	</button>
+
+	<p id="statusText"></p>
+
+	<script>
+		function turnOn() {
+			//สั่งให้เปลี่ยนรูปที่ id เป้น on
+			document.getElementById('myImg').src='img/pic_bulbon.gif'
+
+			//ดึงข้อความจาก input id ชื่อว่า username
+		let userName = document.getElementById('userName').value
+			//เอาข้อความจาก userName+สถานะ แสดงที่ id ชื่อว่า
+			//statusText
+		document.getElementById('statusText').textContent = userName+'เปิดไฟ'
+		}
+		function turnOff() {
+			document.getElementById('myImg').src='img/pic_bulboff.gif'
+
+			let userName = document.getElementById('userName').value
+
+			document.getElementById('statusText').textContent = userName+'ปิดไฟ'
+		}
+	</script>
+
+</body>
+</html>
